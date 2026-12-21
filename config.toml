@@ -23,4 +23,4 @@ title   = "My New Hugo Site"
 
   [module.hugoVersion]
     extended = true
-    min      = "0.168.0"
+    min      = "0.170.0"
