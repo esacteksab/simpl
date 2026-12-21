@@ -8,9 +8,9 @@
         path   = ".venv"
 
 [tools]
-  pnpm          = "11.25.0"
+  pnpm          = "12"
   hugo-extended = "v0.165.0"
-  node          = "22.23.0"
+  node          = "22"
   uv            = "latest"
   golang        = "1.27"
   python        = "3.14"
